@@ -149,3 +149,73 @@ $post_data = array(
 　'simai_url' => '※記述方法は別途→※3' 
 );
 ```
+
+
+※1 料金の記述方法
+管理ページ上のGUIで登録し、内容はXMLでDB保存しています
+
+[priceエレメントのプロパティ]
+
+id:編集セル識別用のIDです
+[t数値]表示用
+[n数値]空白用 枠や値は表示されません
+
+class:
+	cl_title　タイトル
+	cl_hd　ヘッダ
+	cl_th　THセル 
+	cl_td　TDセル
+	cl_sp　空白
+
+colspan:4列構成の幅を指定します
+
+n_val:料金の値を設定します　※検索に使えるよう用意しましたが、現在未使用です
+
+
+PCは4列で表示します。
+携帯/スマホは2列表示にするため、 colSpan="1"を colSpan="2"と読み替えて強制的に2列表示にしています
+
+
+例)
+```
+<root>
+	<price id="t1" class="cl_title" colSpan="4" n_val="">▼▼基本料金 </price>
+	<price id="t2" class="cl_th" colSpan="2" n_val="">入場料</price>
+	<price id="t3" class="cl_td" colSpan="2" n_val="">2,000円</price>
+	<price id="t4" class="cl_th" colSpan="2" n_val="">指名料</price>
+	<price id="t5" class="cl_td" colSpan="2" n_val="">1,000円&lt;br&gt;※100分コース以上は2,000円</price>
+	<price id="t6" class="cl_th" colSpan="2" n_val="">延長料</price>
+	<price id="t7" class="cl_td" colSpan="2" n_val="">10,000円/30分</price>
+	<price id="t8" class="cl_th" colSpan="1" n_val="">カード利用</price>
+	<price id="t9" class="cl_td" colSpan="1" n_val="">○</price>
+	<price id="t10" class="cl_th" colSpan="1" n_val="">領収書</price>
+	<price id="t11" class="cl_td" colSpan="1" n_val="">○</price>
+	<price id="s1" class="cl_sp" colSpan="4" n_val="">-空白-</price>
+	<price id="t12" class="cl_title" colSpan="4" n_val="">▼▼システム料金</price>
+	<price id="t13" class="cl_hd" colSpan="4" n_val="">ドリームコース（指名予約不可）</price>
+	<price id="t14" class="cl_th" colSpan="2" n_val="">コミコミ40分</price>
+	<price id="t15" class="cl_td" colSpan="2" n_val="">10,000円</price>
+	<price id="t16" class="cl_td" colSpan="4" n_val="">全身リップ・生尺・69、口内発射　※女の子受け身なし</price>
+	<price id="s2" class="cl_sp" colSpan="4" n_val="">-空白-</price>
+	<price id="t17" class="cl_hd" colSpan="4" n_val="">通常コース</price>
+	<price id="t18" class="cl_th" colSpan="2" n_val="">50分</price>
+	<price id="t19" class="cl_td" colSpan="2" n_val="">14,000円</price>
+	<price id="t20" class="cl_td" colSpan="4" n_val="">キス、女の子受け身、全身リップ、生尺、69、口内発射</price>
+	<price id="t21" class="cl_th" colSpan="2" n_val="">65分</price>
+	<price id="t22" class="cl_td" colSpan="2" n_val="">19,000円</price>
+	<price id="t23" class="cl_td" colSpan="4" n_val="">50分の内容＋ローション椅子洗い、素股</price>
+	<price id="s3" class="cl_sp" colSpan="4" n_val="">-空白-</price>
+	<price id="t24" class="cl_hd" colSpan="4" n_val="">VIPコース</price>
+	<price id="t25" class="cl_th" colSpan="2" n_val="">85分</price>
+	<price id="t26" class="cl_td" colSpan="2" n_val="">25,000円</price>
+	<price id="t27" class="cl_td" colSpan="4" n_val="">65分の内容＋コスチュームつき＋2回抜きOK</price>
+	<price id="t28" class="cl_td" colSpan="4" n_val="">※100分以上のコースもできます。詳しくはご相談くださいませ。</price>
+	<price id="s4" class="cl_sp" colSpan="4" n_val="">-空白-</price>
+	<price id="t29" class="cl_title" colSpan="4" n_val="">▼▼オプション料金</price>
+	<price id="t30" class="cl_th" colSpan="2" n_val="">コスチューム</price>
+	<price id="t31" class="cl_td" colSpan="2" n_val="">1,000円</price>
+	<price id="t32" class="cl_td" colSpan="4" n_val="">セーラー服･ナース･ドレス･etc...&lt;br&gt;他、季節により様々な衣装も登場します♪</price>
+	<price id="t33" class="cl_th" colSpan="2" n_val="">バイブ</price>
+	<price id="t34" class="cl_td" colSpan="2" n_val="">2,000円</price>
+</root>
+```
