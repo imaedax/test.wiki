@@ -109,19 +109,19 @@ $post_data = array(
     //略
   ),
 
-　'checkitup => '※htmlで記述します',  //
-　'shop_data_text => '『名駅エリアNo.1宣言』今名古屋でイチオシの注目店です!!目を高級感溢れる清潔で綺麗な店内はまさにデザイナーズヘルス♪',  //ショップデータのテキストです
+　'checkitup' => '※htmlで記述します',  //
+　'shop_data_text' => '『名駅エリアNo.1宣言』今名古屋でイチオシの注目店です!!目を高級感溢れる清潔で綺麗な店内はまさにデザイナーズヘルス♪',  //ショップデータのテキストです
 　'logo_pc' => 'http://image1.fuzoku-db.jp/23/4623/misc/other/5093668a02bf3d4c1de06485.jpg', //PCロゴ画像URL
 　'logo_mb' => 'http://image1.fuzoku-db.jp/23/4623/misc/other/4f4de3480164a6bc465f9bc6.jpg', //携帯ロゴ画像URL
 　'logo_sp' => 'http://image1.fuzoku-db.jp/23/4623/misc/other/4f4de3480164a6bc465f9bc6.jpg', //スマホロゴ画像URL
 
 
-　'price_xml => '※記述方法は別途→※1' //
-　'coupon_xml => '※記述方法は別途→※2' //
-　'use_coupon_pc => 1 //PC・SPクーポン表示（PC）
-　'use_coupon_mb => 1 //携帯クーポン表示（MB）
+　'price_xml' => '※記述方法は別途→※1' //
+　'coupon_xml' => '※記述方法は別途→※2' //
+　'use_coupon_pc' => 1 //PC・SPクーポン表示（PC）
+　'use_coupon_mb' => 1 //携帯クーポン表示（MB）
 
-　'mobile_menu => '【<a href="./i/06cos.html">ｺｽﾁｭｰﾑ一覧</a>】' //携帯版用の追加メニューです。htmlファイルをFTPアップロードしてリンクさせたりします
+　'mobile_menu' => '【<a href="./i/06cos.html">ｺｽﾁｭｰﾑ一覧</a>】' //携帯版用の追加メニューです。htmlファイルをFTPアップロードしてリンクさせたりします
 
 //外部サイトの姉妹店
 　'simai_url' => '※記述方法は別途→※3' 
