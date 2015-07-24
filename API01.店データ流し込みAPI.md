@@ -158,34 +158,34 @@ $post_data = array(
             <td class="xl65" width="127" style="width:95pt">型</td>
             <td class="xl65" width="67" style="width:50pt">必須</td>
             <td class="xl65" width="582" style="width:437pt">説明</td>
-            <td class="xl65" width="72" style="width:54pt">　</td>
+            <td class="xl65" width="72" style="width:54pt">既定値</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">shop_id</td>
             <td>int</td>
             <td>*</td>
-            <td>&#160;</td>
+            <td>店ID</td>
             <td>&#160;</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">url_name</td>
             <td>varchar(20)</td>
             <td>*</td>
-            <td>店ごとにユニークな文字列になります。</td>
+            <td>店コード</td>
             <td>&#160;</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">shop_name</td>
             <td>varchar(200)</td>
             <td>*</td>
-            <td>サイト上の店名表示となります。</td>
+            <td>店舗名　</td>
             <td>&#160;</td>
         </tr>
         <tr height="67" style="mso-height-source:userset;height:50.25pt">
             <td height="67" style="height:50.25pt">shop_name_search</td>
             <td>varchar(400)</td>
             <td>*</td>
-            <td class="xl66" width="582" style="width:437pt">複数の単語を登録する際はカンマかスペースで区切って下さい。<br />
+            <td class="xl66" width="582" style="width:437pt">検索ワード　複数の単語を登録する際はカンマかスペースで区切って下さい。<br />
             最初の単語は携帯の登録店舗一覧でも使用されるので読み仮名（全角カタカナ）を入力してください。</td>
             <td>&#160;</td>
         </tr>
@@ -193,7 +193,7 @@ $post_data = array(
             <td height="36" style="height:27.0pt">shop_level</td>
             <td>int</td>
             <td>*</td>
-            <td class="xl66" width="582" style="width:437pt">0～10 数値が大きいほど店検索結果で上位表示されます。   <br />
+            <td class="xl66" width="582" style="width:437pt">店レベル　0～10   数値が大きいほど店検索結果で上位表示されます。 <br />
             （東海では通常プランで「レベル5」を機能制限プランで「レベル0」を使用中）</td>
             <td align="right">5</td>
         </tr>
@@ -201,82 +201,81 @@ $post_data = array(
             <td height="18" style="height:13.5pt">state</td>
             <td>int</td>
             <td>*</td>
-            <td>0：下書き　1：公開　2：公開停止</td>
+            <td>公開状態&#160; 0：下書き　1：公開　2：公開停止</td>
             <td align="right">0</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">gyousyu_id</td>
             <td>int</td>
             <td>*</td>
-            <td>業種マスタのID</td>
+            <td>業種ID　業種マスタ参照</td>
             <td>&#160;</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">gyousyu_category_id</td>
             <td>int</td>
             <td>*</td>
-            <td>業種カテゴリマスタのID</td>
+            <td>業種カテゴリID　業種カテゴリマスタ参照</td>
             <td>&#160;</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">area_from_id</td>
             <td>int</td>
             <td>*</td>
-            <td>エリアマスタのIDを登録します</td>
+            <td>エリアID　エリアマスタ参照</td>
             <td>&#160;</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">min_price</td>
             <td>int</td>
             <td>*</td>
-            <td>検索の対象項目</td>
+            <td>最低料金　料金検索の対象になります</td>
             <td align="right">0</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">update_date</td>
             <td>datetime</td>
             <td>*</td>
-            <td>&#160;</td>
+            <td>更新日時</td>
             <td>現在日時</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">create_date</td>
             <td>datetime</td>
             <td>*</td>
-            <td>&#160;</td>
+            <td>作成日時</td>
             <td>現在日時</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">publish_date</td>
             <td>datetime</td>
             <td>*</td>
-            <td>公開日時になります。公開状態で先の日時に設定されていた場合は「公開予約」になります</td>
+            <td>公開日時　公開状態で先の日時に設定されていた場合は「公開予約」になります</td>
             <td>&#160;</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">national_id</td>
             <td>int</td>
             <td>*</td>
-            <td>女の子の検索でお店の国タイプを指定できます　日本：10/アジア系:20/欧州系：30　</td>
+            <td>お店の国タイプ　　日本：10/アジア系:20/欧州系：30　</td>
             <td align="right">10</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">free</td>
             <td>bit</td>
             <td>*</td>
-            <td>無料店では簡易型のデザインページとなります。　無料店0　有料店1</td>
+            <td>無料店フラグ　無料店は簡易型のデザインページとなります。　0：無料店　1：有料店</td>
             <td align="right">1</td>
         </tr>
         <tr height="18" style="height:13.5pt">
             <td height="18" style="height:13.5pt">service</td>
             <td>varchar(400)</td>
             <td>*</td>
-            <td>こだわりマスタのIDを複数登録します　(10),(20),</td>
+            <td>こだわりID こだわりマスタのIDを複数登録します　(10),(20),</td>
             <td>&#160;</td>
         </tr>
     </tbody>
 </table>
-
 
 ※1 料金の記述方法  
 管理ページ上ではGUIで編集し、内容はXML形式でDB保存しています  
