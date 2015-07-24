@@ -149,6 +149,133 @@ $post_data = array(
 　'simai_url' => '※記述方法は別途→※3' 
 );
 ```
+<table border="0" cellpadding="0" cellspacing="0" width="984" style="border-collapse:
+    collapse;width:738pt">
+    <colgroup><col width="136" style="mso-width-source:userset;mso-width-alt:4352;width:102pt" />  <col width="127" style="mso-width-source:userset;mso-width-alt:4064;width:95pt" />  <col width="67" style="mso-width-source:userset;mso-width-alt:2144;width:50pt" />  <col width="582" style="mso-width-source:userset;mso-width-alt:18624;width:437pt" />  <col width="72" style="width:54pt" />  </colgroup>
+    <tbody>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" class="xl65" width="136" style="height:13.5pt;width:102pt">キー</td>
+            <td class="xl65" width="127" style="width:95pt">型</td>
+            <td class="xl65" width="67" style="width:50pt">必須</td>
+            <td class="xl65" width="582" style="width:437pt">説明</td>
+            <td class="xl65" width="72" style="width:54pt">　</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">shop_id</td>
+            <td>int</td>
+            <td>*</td>
+            <td>&#160;</td>
+            <td>&#160;</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">url_name</td>
+            <td>varchar(20)</td>
+            <td>*</td>
+            <td>店ごとにユニークな文字列になります。</td>
+            <td>&#160;</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">shop_name</td>
+            <td>varchar(200)</td>
+            <td>*</td>
+            <td>サイト上の店名表示となります。</td>
+            <td>&#160;</td>
+        </tr>
+        <tr height="67" style="mso-height-source:userset;height:50.25pt">
+            <td height="67" style="height:50.25pt">shop_name_search</td>
+            <td>varchar(400)</td>
+            <td>*</td>
+            <td class="xl66" width="582" style="width:437pt">複数の単語を登録する際はカンマかスペースで区切って下さい。<br />
+            最初の単語は携帯の登録店舗一覧でも使用されるので読み仮名（全角カタカナ）を入力してください。</td>
+            <td>&#160;</td>
+        </tr>
+        <tr height="36" style="height:27.0pt">
+            <td height="36" style="height:27.0pt">shop_level</td>
+            <td>int</td>
+            <td>*</td>
+            <td class="xl66" width="582" style="width:437pt">0～10 数値が大きいほど店検索結果で上位表示されます。   <br />
+            （東海では通常プランで「レベル5」を機能制限プランで「レベル0」を使用中）</td>
+            <td align="right">5</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">state</td>
+            <td>int</td>
+            <td>*</td>
+            <td>0：下書き　1：公開　2：公開停止</td>
+            <td align="right">0</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">gyousyu_id</td>
+            <td>int</td>
+            <td>*</td>
+            <td>業種マスタのID</td>
+            <td>&#160;</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">gyousyu_category_id</td>
+            <td>int</td>
+            <td>*</td>
+            <td>業種カテゴリマスタのID</td>
+            <td>&#160;</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">area_from_id</td>
+            <td>int</td>
+            <td>*</td>
+            <td>エリアマスタのIDを登録します</td>
+            <td>&#160;</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">min_price</td>
+            <td>int</td>
+            <td>*</td>
+            <td>検索の対象項目</td>
+            <td align="right">0</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">update_date</td>
+            <td>datetime</td>
+            <td>*</td>
+            <td>&#160;</td>
+            <td>現在日時</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">create_date</td>
+            <td>datetime</td>
+            <td>*</td>
+            <td>&#160;</td>
+            <td>現在日時</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">publish_date</td>
+            <td>datetime</td>
+            <td>*</td>
+            <td>公開日時になります。公開状態で先の日時に設定されていた場合は「公開予約」になります</td>
+            <td>&#160;</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">national_id</td>
+            <td>int</td>
+            <td>*</td>
+            <td>女の子の検索でお店の国タイプを指定できます　日本：10/アジア系:20/欧州系：30　</td>
+            <td align="right">10</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">free</td>
+            <td>bit</td>
+            <td>*</td>
+            <td>無料店では簡易型のデザインページとなります。　無料店0　有料店1</td>
+            <td align="right">1</td>
+        </tr>
+        <tr height="18" style="height:13.5pt">
+            <td height="18" style="height:13.5pt">service</td>
+            <td>varchar(400)</td>
+            <td>*</td>
+            <td>こだわりマスタのIDを複数登録します　(10),(20),</td>
+            <td>&#160;</td>
+        </tr>
+    </tbody>
+</table>
 
 
 ※1 料金の記述方法  
